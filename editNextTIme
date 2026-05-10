@@ -1,0 +1,26 @@
+// using (var repo = new Repository(tempPath)) 
+// {
+//    // Do your work
+// } 
+// // Handle is released here
+
+// CleanUp(tempPath); // Now run your cleanup
+
+
+// public void CleanUp(string path)
+// {
+//     if (Directory.Exists(path))
+//     {
+//         // 1. Get all files in the directory and subdirectories
+//         var files = Directory.GetFiles(path, "*", SearchOption.AllDirectories);
+        
+//         foreach (var file in files)
+//         {
+//             // 2. Clear the Read-Only attribute
+//             File.SetAttributes(file, FileAttributes.Normal);
+//         }
+
+//         // 3. Now the folder is "unlocked" for deletion
+//         Directory.Delete(path, true);
+//     }
+// }
